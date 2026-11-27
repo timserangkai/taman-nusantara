@@ -1,3 +1,5 @@
+![Taman Nusantara — Tampilan Utama](docs/images/banner.png)
+
 # 🌴 Taman Nusantara
 
 **Jelajahi. Pelajari. Lestarikan — bersama.**
@@ -20,6 +22,32 @@ Proyek ini dipresentasikan untuk **Kategori 03: Digital Cultural Tourism Experie
 | Platform | Web responsif (desktop & mobile), tanpa instalasi |
 | Pendekatan | *Client-side*, zero-backend by default |
 | Fokus | Pariwisata budaya digital, edukasi kebudayaan, komunitas |
+
+---
+
+![Kategori](https://img.shields.io/badge/Kategori-03%20Digital%20Cultural%20Tourism-1B5E4B?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Dokumentasi%20Publik-D4AF37?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Web%20Responsif-2E7D6B?style=flat-square)
+![Konten](https://img.shields.io/badge/Konten-32%20Rumah%20Adat-8B6F1B?style=flat-square)
+
+> **Dalam satu kalimat:** Taman Nusantara mengubah kepulauan Indonesia menjadi taman budaya 3D yang bisa dijelajahi, dipelajari, dan dikembangkan bersama warga — tanpa perlu membeli tiket pesawat.
+
+## 📑 Daftar Isi
+
+1. Ringkasan Proyek
+2. Latar Belakang & Solusi
+3. Fitur Unggulan
+4. Tangkapan Layar Aplikasi
+5. Cakupan Konten
+6. Arsitektur Teknis
+7. Struktur Modul
+8. Alur Pengalaman Pengguna
+9. Dampak yang Diharapkan
+10. Tim & Kategori
+11. Status & Pengembangan Lanjutan
+12. Sumber & Referensi Budaya
+13. Hak Cipta & Penggunaan
+14. Tentang Repository Ini
 
 ---
 
@@ -93,6 +121,11 @@ Berikut adalah tampilan nyata aplikasi saat dijalankan di peramban.
 ## 🧩 Arsitektur Teknis (Ringkasan)
 
 Proyek dibangun sebagai aplikasi satu halaman tanpa backend wajib.
+
+![Arsitektur sistem Taman Nusantara](docs/images/arsitektur.png)
+
+*Gambaran lapisan sistem secara konseptual — tanpa kode sumber.*
+
 
 - **Vanilla JavaScript (ES Modules)** dengan arsitektur modular per domain: *core, buildings, props, map, ui, community*.
 - **Three.js** untuk rendering 3D dan **CSS2DRenderer** untuk label hibrida.
@@ -184,6 +217,26 @@ Aplikasi telah melalui modularisasi penuh dan beberapa putaran audit konten sert
 - penyelarasan dokumentasi jumlah model dengan cakupan konten terbaru,
 - penguatan penanganan galat saat inisialisasi,
 - penyediaan alur verifikasi otomatis dan konfigurasi multiplayer yang lebih sederhana.
+
+---
+
+## 📚 Sumber & Referensi Budaya
+
+Deskripsi arsitektur, filosofi, dan praktik adat dalam dokumentasi ini disusun dengan merujuk pada literatur terbuka seperti Wikipedia dan publikasi Kemendikbudristek, serta hasil audit arsitektur vernakular internal Tim Serangkai. Setiap entitas budaya pada aplikasi menyertakan sumber referensi pada datanya.
+
+Dokumen internal yang menjadi dasar penyusunan README ini (disimpan pada repositori pengembangan privat, tidak dipublikasikan di sini):
+
+- `AUDIT_REPORT.md` — laporan audit teknis & kualitas sistem
+- `AUDIT_RUMAH_JAWA.md` — audit keakuratan arsitektur rumah adat Pulau Jawa
+- `AUDIT_RUMAH_NUSANTARA.md` — audit keakuratan arsitektur 32 rumah adat se-Nusantara
+- `DOKUMENTASI_PROYEK.md` — dokumentasi resmi proyek
+- `BUGS_AND_FEATURES.md` — riwayat perbaikan dan fitur
+
+---
+
+## ©️ Hak Cipta & Penggunaan
+
+Seluruh materi dalam repository ini — teks, tata letak, diagram, dan tangkapan layar — disiapkan oleh **Tim Serangkai** untuk keperluan presentasi kompetisi. Kode sumber aplikasi tidak disertakan dan disimpan secara terpisah. Penggunaan materi dokumentasi ini untuk keperluan selain penilaian kompetisi memerlukan izin tertulis dari tim.
 
 ---
 
