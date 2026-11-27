@@ -75,6 +75,21 @@ Setiap model dibangun secara parametrik dengan proporsi arsitektural yang diperi
 
 ---
 
+## 🖼️ Tangkapan Layar Aplikasi
+
+Berikut adalah tampilan nyata aplikasi saat dijalankan di peramban.
+
+| Peta Kepulauan Nusantara | Dunia 3D — Pendopo Joglo, Jawa Tengah |
+|:---:|:---:|
+| ![Peta kepulauan Nusantara](https://raw.githubusercontent.com/timserangkai/taman-nusantara/main/docs/screenshots/01-peta-kepulauan.png) | ![Dunia 3D Pendopo Joglo](https://raw.githubusercontent.com/timserangkai/taman-nusantara/main/docs/screenshots/02-pulau-jawa-3d.png) |
+| Peta 2D berbasis poligon geografis riil dengan misi budaya. | Eksplorasi 3D dengan gapura kawasan adat dan musyawarah. |
+
+![Modul belajar dan kuis budaya](https://raw.githubusercontent.com/timserangkai/taman-nusantara/main/docs/screenshots/03-modal-belajar-kuis.png)
+
+*Modul belajar: deskripsi rumah adat, inspeksi 360°, dan kuis Koin Wastra.*
+
+---
+
 ## 🧩 Arsitektur Teknis (Ringkasan)
 
 Proyek dibangun sebagai aplikasi satu halaman tanpa backend wajib.
@@ -88,6 +103,43 @@ Proyek dibangun sebagai aplikasi satu halaman tanpa backend wajib.
 - **Preset kualitas grafis dan kecepatan gerak** agar pengalaman tetap nyaman di perangkat dengan kemampuan berbeda.
 
 Pemisahan domain membuat fitur baru bisa ditambahkan lewat mekanisme callback terpusat, tanpa menciptakan ketergantungan melingkar antar modul.
+
+---
+
+## 🗂️ Struktur Modul (Ringkasan)
+
+Repository publik ini hanya berisi dokumen dan gambar. Struktur di bawah adalah **peta konseptual** aplikasi yang kode sumbernya disimpan terpisah secara privat — hanya nama folder dan perannya yang ditampilkan, bukan implementasinya.
+
+```text
+taman-nusantara/                 ← repository publik (dokumentasi)
+├── README.md                    ← dokumen ini
+└── docs/screenshots/
+    ├── 01-peta-kepulauan.png
+    ├── 02-pulau-jawa-3d.png
+    └── 03-modal-belajar-kuis.png
+
+aplikasi/                        ← kode sumber (privat, tidak dipublikasikan)
+├── index.html                   Entry point, importmap, kerangka HUD
+├── main.js                      Orkestrator: boot, loop, navigasi, geofencing
+├── style.css                    Sistem visual & responsivitas
+├── data.js                      Ensiklopedia rumah adat, kuis, pasar, roadmap
+├── geo.js                       Poligon geografis Indonesia (GIS)
+├── store.js                     Progres, Koin Wastra, usulan, chat
+├── audio.js                     Musik daerah & efek suara prosedural
+├── config.js                    Konfigurasi komunitas opsional
+├── assets/                      Logo, favicon, identitas visual
+├── docs/                        Dokumentasi & laporan audit
+├── vendor/                      Pustaka 3D dan komponen pendukung
+└── src/
+    ├── core/                    state · engine · player · materials · terrain
+    ├── buildings/               komponen umum + 6 modul rumah adat per pulau
+    ├── props/                   atmosphere · boundaries · cultural · flora
+    ├── map/                     archipelago — peta 2D interaktif
+    ├── ui/                      modals · photo · quests · tutorial · compass
+    └── community/               panels — musyawarah · pasar · balai · festival
+```
+
+Pemisahan per domain membuat tiap bagian dapat dikembangkan tanpa saling merusak. Modul antarmuka menerima aksi lewat callback terpusat, sehingga fitur baru bisa ditambahkan tanpa menciptakan ketergantungan melingkar.
 
 ---
 
